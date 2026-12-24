@@ -8,6 +8,26 @@
 <title>C4GCustomiser | C4G Hub</title>
 <link rel="icon" href="assets/c4g-logo.png">
 <link rel="stylesheet" href="style.css">
+<style>
+/* Display the wide wordmark without its transparent vertical margins. */
+.customiser-hero .customiser-logo-heading {
+  display: block;
+  width: 100%;
+  max-width: 640px;
+  aspect-ratio: 6 / 1;
+  margin: 0.85rem 0 1rem;
+  line-height: 1;
+  overflow: hidden;
+}
+.customiser-hero .customiser-logo-heading img {
+  display: block;
+  max-width: none;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+</style>
 </head>
 <body class="customiser-page">
 <canvas id="particles" aria-hidden="true"></canvas>
@@ -40,9 +60,9 @@
 <header class="page-hero customiser-hero">
 <div class="container customiser-hero-layout">
 <div class="reveal">
-<span class="kicker">✦ v1.0.0 Public Beta is here</span>
-<h1>C4G<em>CUSTOMISER.</em></h1>
-<p>Personalise Discord beyond the ordinary. Create your own look with custom wallpapers, transparent panels, theme colours, fonts and reusable presets.</p>
+<span class="kicker">✦ Public beta</span>
+<h1 class="customiser-logo-heading"><img src="assets/c4g-customiser-horizontal.png" alt="C4GCustomiser" width="2172" height="724" fetchpriority="high"></h1>
+<p>Personalise Discord with your own wallpapers, colours, fonts, transparent panels and saved presets.</p>
 <div class="hero-actions">
 <a class="button primary" href="#download">Download Public Beta ↓</a>
 <a class="button ghost" href="#features">Explore features</a>
@@ -127,18 +147,18 @@
 <div class="reveal">
 <span class="eyebrow">Get C4GCustomiser</span>
 <h2>YOUR NEXT LOOK<br>STARTS HERE.</h2>
-<p>The C4GCustomiser Public Beta is now available for Windows! Download the official Manager to install, update and manage your custom Discord experience.</p>
+<p>Download C4GCustomiser Manager to install and update the plugin on Windows.</p>
 <div class="chip-row">
 <span>Windows 64-bit</span>
 <span>Guided installation</span>
-<span>Public Beta 1</span>
+<span>Public beta</span>
 </div>
 </div>
 
 <div class="customiser-download-card reveal">
-<span class="tag">Public Beta Available</span>
+<span class="tag">Public beta</span>
 <h3>C4GCustomiser for Windows</h3>
-<p>Download the official C4GCustomiser Manager to get started. The Manager handles installation, plugin updates and release verification.</p>
+<p>The official Manager installs the latest available compatible plugin release and checks for updates.</p>
 
 <a
 class="button primary"
@@ -148,7 +168,7 @@ href="https://github.com/cal0420/-C4GCustomiser-Manager/releases/download/v1.2.0
 </a>
 
 <div class="customiser-download-meta">
-<span>Plugin: v1.0.0 Public Beta 1</span>
+<span>Release channel: Public beta</span>
 <span>Manager: v1.2.0</span>
 <span>Platform: Windows 64-bit</span>
 </div>
@@ -158,15 +178,7 @@ Windows 11 tested. Windows 10 compatibility is experimental.
 Discord server membership and plugin verification are required.
 </p>
 
-<p>
-<a
-href="https://github.com/cal0420/C4GCustomiser-Releases/releases/tag/v1.0.0-public-beta.1"
-target="_blank"
-rel="noopener noreferrer"
->
-View Public Beta Changelog ↗
-</a>
-</p>
+<p class="customiser-download-note">You can read the latest plugin and Manager release notes in the Manager.</p>
 </div>
 </div>
 </section>
